@@ -1,5 +1,5 @@
 {
- "last_check": "2026-12-06T01:25:00",
+ "last_check": "2026-12-06T06:09:00",
  "theaters": {
   "linnateater": {
    "reminders": {
@@ -10,66 +10,6 @@
     }
    },
    "perfs": {
-    "2027-03-20 19:00 Klaaslehekesed": {
-     "date": "2027-03-20",
-     "time": "19:00",
-     "title": "Klaaslehekesed",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-24 19:00 Klaaslehekesed": {
-     "date": "2027-03-24",
-     "time": "19:00",
-     "title": "Klaaslehekesed",
-     "venue": "Tallinna Linnateater",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-12 19:00 Teekond Damaskusesse": {
-     "date": "2027-02-12",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-15 19:00 Küürakas": {
-     "date": "2027-03-15",
-     "time": "19:00",
-     "title": "Küürakas",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-19 19:00 Teekond Damaskusesse": {
-     "date": "2027-02-19",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-16 19:00 Küürakas": {
-     "date": "2027-03-16",
-     "time": "19:00",
-     "title": "Küürakas",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
     "2027-02-20 19:00 Teekond Damaskusesse": {
      "date": "2027-02-20",
      "time": "19:00",
@@ -180,11 +120,31 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
+    "2027-01-29 19:00 Teekond Damaskusesse": {
+     "date": "2027-01-29",
+     "time": "19:00",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
     "2027-03-06 19:00 Klaaslehekesed": {
      "date": "2027-03-06",
      "time": "19:00",
      "title": "Klaaslehekesed",
      "venue": "Taevasaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-01-30 19:00 Teekond Damaskusesse": {
+     "date": "2027-01-30",
+     "time": "19:00",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -200,16 +160,6 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-01-21 19:00 Suur veeuputus": {
-     "date": "2027-01-21",
-     "time": "19:00",
-     "title": "Suur veeuputus",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
     "2027-02-10 19:00 Teekond Damaskusesse": {
      "date": "2027-02-10",
      "time": "19:00",
@@ -220,11 +170,11 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-01-23 19:00 Suur veeuputus": {
-     "date": "2027-01-23",
+    "2027-03-20 19:00 Klaaslehekesed": {
+     "date": "2027-03-20",
      "time": "19:00",
-     "title": "Suur veeuputus",
-     "venue": "Suur saal",
+     "title": "Klaaslehekesed",
+     "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -240,20 +190,50 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-02-19 19:00 Suur veeuputus": {
-     "date": "2027-02-19",
+    "2027-03-24 19:00 Klaaslehekesed": {
+     "date": "2027-03-24",
      "time": "19:00",
-     "title": "Suur veeuputus",
+     "title": "Klaaslehekesed",
+     "venue": "Tallinna Linnateater",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-12 19:00 Teekond Damaskusesse": {
+     "date": "2027-02-12",
+     "time": "19:00",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-15 19:00 Küürakas": {
+     "date": "2027-03-15",
+     "time": "19:00",
+     "title": "Küürakas",
      "venue": "Suur saal",
      "desc": "",
      "status": "other",
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-02-20 19:00 Suur veeuputus": {
-     "date": "2027-02-20",
+    "2027-02-19 19:00 Teekond Damaskusesse": {
+     "date": "2027-02-19",
      "time": "19:00",
-     "title": "Suur veeuputus",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-16 19:00 Küürakas": {
+     "date": "2027-03-16",
+     "time": "19:00",
+     "title": "Küürakas",
      "venue": "Suur saal",
      "desc": "",
      "status": "other",
@@ -265,6 +245,16 @@
      "time": "19:00",
      "title": "Ülestähendusi põranda alt",
      "venue": "Must saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-15 19:00 Kolemees": {
+     "date": "2027-02-15",
+     "time": "19:00",
+     "title": "Kolemees",
+     "venue": "Väike saal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -450,16 +440,6 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-01-29 19:00 Teekond Damaskusesse": {
-     "date": "2027-01-29",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
     "2027-01-20 19:00 Suur veeuputus": {
      "date": "2027-01-20",
      "time": "19:00",
@@ -470,11 +450,201 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-01-30 19:00 Teekond Damaskusesse": {
-     "date": "2027-01-30",
+    "2027-01-21 19:00 Suur veeuputus": {
+     "date": "2027-01-21",
      "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-01-23 19:00 Suur veeuputus": {
+     "date": "2027-01-23",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-19 19:00 Suur veeuputus": {
+     "date": "2027-02-19",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-20 19:00 Suur veeuputus": {
+     "date": "2027-02-20",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-03 19:00 Avamine": {
+     "date": "2027-03-03",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-01-14 19:00 Kolemees": {
+     "date": "2027-01-14",
+     "time": "19:00",
+     "title": "Kolemees",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-04 19:00 Avamine": {
+     "date": "2027-03-04",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-05 19:00 Avamine": {
+     "date": "2027-03-05",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-23 19:00 Avamine": {
+     "date": "2027-03-23",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-24 19:00 Avamine": {
+     "date": "2027-03-24",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-04 19:00 Krum": {
+     "date": "2027-02-04",
+     "time": "19:00",
+     "title": "Krum",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-23 19:00 Alguses oli laul": {
+     "date": "2027-02-23",
+     "time": "19:00",
+     "title": "Alguses oli laul",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-25 19:00 Alguses oli laul": {
+     "date": "2027-02-25",
+     "time": "19:00",
+     "title": "Alguses oli laul",
+     "venue": "Viimsi Huvikeskus",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-27 19:00 Alguses oli laul": {
+     "date": "2027-02-27",
+     "time": "19:00",
+     "title": "Alguses oli laul",
+     "venue": "Haapsalu Kultuurikeskus",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-23 19:00 Viimane liivlane": {
+     "date": "2027-03-23",
+     "time": "19:00",
+     "title": "Viimane liivlane",
+     "venue": "Võlvsaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-30 19:00 Alguses oli laul": {
+     "date": "2027-03-30",
+     "time": "19:00",
+     "title": "Alguses oli laul",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-29 19:00 Viimane liivlane": {
+     "date": "2027-03-29",
+     "time": "19:00",
+     "title": "Viimane liivlane",
+     "venue": "Võlvsaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-01-09 19:00 Õpetatud naised": {
+     "date": "2027-01-09",
+     "time": "19:00",
+     "title": "Õpetatud naised",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-30 19:00 Viimane liivlane": {
+     "date": "2027-03-30",
+     "time": "19:00",
+     "title": "Viimane liivlane",
+     "venue": "Võlvsaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-04 19:00 Annapurna": {
+     "date": "2027-03-04",
+     "time": "19:00",
+     "title": "Annapurna",
+     "venue": "Väike saal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -555,275 +725,6 @@
      "time": "19:00",
      "title": "Nachtland",
      "venue": "Suur saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-03 19:00 Avamine": {
-     "date": "2027-03-03",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-01-14 19:00 Kolemees": {
-     "date": "2027-01-14",
-     "time": "19:00",
-     "title": "Kolemees",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-04 19:00 Avamine": {
-     "date": "2027-03-04",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-15 19:00 Kolemees": {
-     "date": "2027-02-15",
-     "time": "19:00",
-     "title": "Kolemees",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-05 19:00 Avamine": {
-     "date": "2027-03-05",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-23 19:00 Avamine": {
-     "date": "2027-03-23",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-24 19:00 Avamine": {
-     "date": "2027-03-24",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-04 19:00 Krum": {
-     "date": "2027-02-04",
-     "time": "19:00",
-     "title": "Krum",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-23 19:00 Alguses oli laul": {
-     "date": "2027-02-23",
-     "time": "19:00",
-     "title": "Alguses oli laul",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-10 19:00 Tõeline lääs": {
-     "date": "2027-02-10",
-     "time": "19:00",
-     "title": "Tõeline lääs",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-25 19:00 Alguses oli laul": {
-     "date": "2027-02-25",
-     "time": "19:00",
-     "title": "Alguses oli laul",
-     "venue": "Viimsi Huvikeskus",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-11 19:00 Tõeline lääs": {
-     "date": "2027-02-11",
-     "time": "19:00",
-     "title": "Tõeline lääs",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-27 19:00 Alguses oli laul": {
-     "date": "2027-02-27",
-     "time": "19:00",
-     "title": "Alguses oli laul",
-     "venue": "Haapsalu Kultuurikeskus",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-23 19:00 Viimane liivlane": {
-     "date": "2027-03-23",
-     "time": "19:00",
-     "title": "Viimane liivlane",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-30 19:00 Alguses oli laul": {
-     "date": "2027-03-30",
-     "time": "19:00",
-     "title": "Alguses oli laul",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-29 19:00 Viimane liivlane": {
-     "date": "2027-03-29",
-     "time": "19:00",
-     "title": "Viimane liivlane",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-01-09 19:00 Õpetatud naised": {
-     "date": "2027-01-09",
-     "time": "19:00",
-     "title": "Õpetatud naised",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-30 19:00 Viimane liivlane": {
-     "date": "2027-03-30",
-     "time": "19:00",
-     "title": "Viimane liivlane",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-04 19:00 Annapurna": {
-     "date": "2027-03-04",
-     "time": "19:00",
-     "title": "Annapurna",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-24 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-03-24",
-     "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-01 19:00 Puhkus": {
-     "date": "2027-02-01",
-     "time": "19:00",
-     "title": "Puhkus",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-25 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-03-25",
-     "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-02 19:00 Puhkus": {
-     "date": "2027-02-02",
-     "time": "19:00",
-     "title": "Puhkus",
-     "venue": "Taevasaal",
-     "desc": "RESERVEERITUD ETENDUS",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-09 19:00 EXIT!": {
-     "date": "2027-02-09",
-     "time": "19:00",
-     "title": "EXIT!",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-01-12 19:00 Uskuja": {
-     "date": "2027-01-12",
-     "time": "19:00",
-     "title": "Uskuja",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-04 19:00 Sinisilmsed": {
-     "date": "2027-02-04",
-     "time": "19:00",
-     "title": "Sinisilmsed",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-13 19:00 Uskuja": {
-     "date": "2027-03-13",
-     "time": "19:00",
-     "title": "Uskuja",
-     "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -979,11 +880,31 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
+    "2027-02-10 19:00 Tõeline lääs": {
+     "date": "2027-02-10",
+     "time": "19:00",
+     "title": "Tõeline lääs",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
     "2027-02-11 19:00 Vaikus": {
      "date": "2027-02-11",
      "time": "19:00",
      "title": "Vaikus",
      "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-11 19:00 Tõeline lääs": {
+     "date": "2027-02-11",
+     "time": "19:00",
+     "title": "Tõeline lääs",
+     "venue": "Väike saal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -1019,40 +940,40 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-03-09 19:00 Öö": {
-     "date": "2027-03-09",
+    "2027-02-01 19:00 Puhkus": {
+     "date": "2027-02-01",
      "time": "19:00",
-     "title": "Öö",
+     "title": "Puhkus",
      "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-03-10 19:00 Öö": {
-     "date": "2027-03-10",
+    "2027-02-02 19:00 Puhkus": {
+     "date": "2027-02-02",
      "time": "19:00",
-     "title": "Öö",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-03-11 19:00 Öö": {
-     "date": "2027-03-11",
-     "time": "19:00",
-     "title": "Öö",
+     "title": "Puhkus",
      "venue": "Taevasaal",
      "desc": "RESERVEERITUD ETENDUS",
      "status": "soldout",
      "url": null
     },
-    "2027-01-13 18:00 Elu on unenägu": {
-     "date": "2027-01-13",
-     "time": "18:00",
-     "title": "Elu on unenägu",
-     "venue": "Suur saal",
+    "2027-01-12 19:00 Uskuja": {
+     "date": "2027-01-12",
+     "time": "19:00",
+     "title": "Uskuja",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-13 19:00 Uskuja": {
+     "date": "2027-03-13",
+     "time": "19:00",
+     "title": "Uskuja",
+     "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -1098,31 +1019,11 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-02-08 19:00 Avamine": {
-     "date": "2027-02-08",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
     "2027-02-06 19:00 Orvud": {
      "date": "2027-02-06",
      "time": "19:00",
      "title": "Orvud",
      "venue": "Väike saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-02-09 19:00 Avamine": {
-     "date": "2027-02-09",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -1138,31 +1039,11 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-01-19 19:00 Öö": {
-     "date": "2027-01-19",
-     "time": "19:00",
-     "title": "Öö",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
     "2027-03-06 19:00 Orvud": {
      "date": "2027-03-06",
      "time": "19:00",
      "title": "Orvud",
      "venue": "Väike saal",
-     "desc": "",
-     "status": "other",
-     "url": null,
-     "sale": "2026-12-07T11:00:00"
-    },
-    "2027-01-25 19:00 Öö": {
-     "date": "2027-01-25",
-     "time": "19:00",
-     "title": "Öö",
-     "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -1256,62 +1137,84 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-01-07 19:00 Puhkus": {
-     "date": "2027-01-07",
+    "2027-03-09 19:00 Öö": {
+     "date": "2027-03-09",
      "time": "19:00",
-     "title": "Puhkus",
+     "title": "Öö",
      "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-03-29 19:00 Karussell": {
-     "date": "2027-03-29",
+    "2027-03-24 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-03-24",
      "time": "19:00",
-     "title": "Karussell",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-10 19:00 Öö": {
+     "date": "2027-03-10",
+     "time": "19:00",
+     "title": "Öö",
      "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-01-28 19:00 Tõeline lääs": {
-     "date": "2027-01-28",
+    "2027-03-25 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-03-25",
      "time": "19:00",
-     "title": "Tõeline lääs",
-     "venue": "Väike saal",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-03-11 19:00 Öö": {
+     "date": "2027-03-11",
+     "time": "19:00",
+     "title": "Öö",
+     "venue": "Taevasaal",
      "desc": "RESERVEERITUD ETENDUS",
      "status": "soldout",
      "url": null
     },
-    "2027-01-22 18:00 Teekond Damaskusesse": {
-     "date": "2027-01-22",
-     "time": "18:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "ESIETENDUS!",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-05 19:00 Orvud": {
-     "date": "2027-02-05",
+    "2027-02-09 19:00 EXIT!": {
+     "date": "2027-02-09",
      "time": "19:00",
-     "title": "Orvud",
-     "venue": "Väike saal",
+     "title": "EXIT!",
+     "venue": "Võlvsaal",
      "desc": "",
      "status": "other",
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-02-26 18:00 Klaaslehekesed": {
-     "date": "2027-02-26",
+    "2027-01-13 18:00 Elu on unenägu": {
+     "date": "2027-01-13",
      "time": "18:00",
-     "title": "Klaaslehekesed",
-     "venue": "Taevasaal",
-     "desc": "ESIETENDUS!",
-     "status": "soldout",
-     "url": null
+     "title": "Elu on unenägu",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-04 19:00 Sinisilmsed": {
+     "date": "2027-02-04",
+     "time": "19:00",
+     "title": "Sinisilmsed",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
     },
     "2027-02-23 19:00 Südameharjutus": {
      "date": "2027-02-23",
@@ -1402,11 +1305,31 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
+    "2027-02-08 19:00 Avamine": {
+     "date": "2027-02-08",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
     "2027-02-17 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
      "date": "2027-02-17",
      "time": "19:00",
      "title": "Käitumisreeglid tänapäeva ühiskonnas",
      "venue": "Hobuveski",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-09 19:00 Avamine": {
+     "date": "2027-02-09",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -1422,11 +1345,31 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
+    "2027-01-19 19:00 Öö": {
+     "date": "2027-01-19",
+     "time": "19:00",
+     "title": "Öö",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
     "2027-02-08 19:00 EXIT!": {
      "date": "2027-02-08",
      "time": "19:00",
      "title": "EXIT!",
      "venue": "Võlvsaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-01-25 19:00 Öö": {
+     "date": "2027-01-25",
+     "time": "19:00",
+     "title": "Öö",
+     "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
@@ -1472,25 +1415,53 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-02-22 19:00 Alguses oli laul": {
-     "date": "2027-02-22",
+    "2027-01-07 19:00 Puhkus": {
+     "date": "2027-01-07",
      "time": "19:00",
-     "title": "Alguses oli laul",
-     "venue": "Suur saal",
+     "title": "Puhkus",
+     "venue": "Taevasaal",
      "desc": "",
      "status": "other",
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2027-01-13 19:00 Kolemees": {
-     "date": "2027-01-13",
+    "2027-03-29 19:00 Karussell": {
+     "date": "2027-03-29",
      "time": "19:00",
-     "title": "Kolemees",
+     "title": "Karussell",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-01-22 18:00 Teekond Damaskusesse": {
+     "date": "2027-01-22",
+     "time": "18:00",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
+     "desc": "ESIETENDUS!",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-05 19:00 Orvud": {
+     "date": "2027-02-05",
+     "time": "19:00",
+     "title": "Orvud",
      "venue": "Väike saal",
      "desc": "",
      "status": "other",
      "url": null,
      "sale": "2026-12-07T11:00:00"
+    },
+    "2027-02-26 18:00 Klaaslehekesed": {
+     "date": "2027-02-26",
+     "time": "18:00",
+     "title": "Klaaslehekesed",
+     "venue": "Taevasaal",
+     "desc": "ESIETENDUS!",
+     "status": "soldout",
+     "url": null
     },
     "2027-01-07 19:00 Õpetatud naised": {
      "date": "2027-01-07",
@@ -1552,8 +1523,37 @@
      "url": null,
      "sale": "2026-12-07T11:00:00"
     },
-    "2026-12-14 19:00 Alguses oli laul": {
-     "date": "2026-12-14",
+    "2027-02-22 19:00 Alguses oli laul": {
+     "date": "2027-02-22",
+     "time": "19:00",
+     "title": "Alguses oli laul",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-01-13 19:00 Kolemees": {
+     "date": "2027-01-13",
+     "time": "19:00",
+     "title": "Kolemees",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "other",
+     "url": null,
+     "sale": "2026-12-07T11:00:00"
+    },
+    "2027-01-28 19:00 Tõeline lääs": {
+     "date": "2027-01-28",
+     "time": "19:00",
+     "title": "Tõeline lääs",
+     "venue": "Väike saal",
+     "desc": "RESERVEERITUD ETENDUS",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-07 19:00 Alguses oli laul": {
+     "date": "2026-12-07",
      "time": "19:00",
      "title": "Alguses oli laul",
      "venue": "Suur saal",
@@ -1561,8 +1561,71 @@
      "status": "soldout",
      "url": null
     },
-    "2026-12-15 19:00 Alguses oli laul": {
-     "date": "2026-12-15",
+    "2026-12-08 19:00 Orvud": {
+     "date": "2026-12-08",
+     "time": "19:00",
+     "title": "Orvud",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-17 19:00 Suur veeuputus": {
+     "date": "2026-12-17",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-09 19:00 Ülestähendusi põranda alt": {
+     "date": "2026-12-09",
+     "time": "19:00",
+     "title": "Ülestähendusi põranda alt",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-10 19:00 Uskuja": {
+     "date": "2026-12-10",
+     "time": "19:00",
+     "title": "Uskuja",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-11 19:00 Vaikus": {
+     "date": "2026-12-11",
+     "time": "19:00",
+     "title": "Vaikus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-12 19:00 Vaikus": {
+     "date": "2026-12-12",
+     "time": "19:00",
+     "title": "Vaikus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-14 19:00 Tõeline Lääs": {
+     "date": "2026-12-14",
+     "time": "19:00",
+     "title": "Tõeline Lääs",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-14 19:00 Alguses oli laul": {
+     "date": "2026-12-14",
      "time": "19:00",
      "title": "Alguses oli laul",
      "venue": "Suur saal",
@@ -1588,11 +1651,11 @@
      "status": "soldout",
      "url": null
     },
-    "2026-12-16 19:00 Alguses oli laul": {
-     "date": "2026-12-16",
+    "2026-12-07 19:00 Orvud": {
+     "date": "2026-12-07",
      "time": "19:00",
-     "title": "Alguses oli laul",
-     "venue": "Suur saal",
+     "title": "Orvud",
+     "venue": "Väike saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1602,6 +1665,15 @@
      "time": "19:00",
      "title": "Tõeline Lääs",
      "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-08 19:00 Alguses oli laul": {
+     "date": "2026-12-08",
+     "time": "19:00",
+     "title": "Alguses oli laul",
+     "venue": "Suur saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1624,11 +1696,20 @@
      "status": "soldout",
      "url": null
     },
-    "2026-12-17 19:00 Suur veeuputus": {
-     "date": "2026-12-17",
+    "2026-12-09 19:00 Orvud": {
+     "date": "2026-12-09",
      "time": "19:00",
-     "title": "Suur veeuputus",
-     "venue": "Suur saal",
+     "title": "Orvud",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-09 19:00 EXIT!": {
+     "date": "2026-12-09",
+     "time": "19:00",
+     "title": "EXIT!",
+     "venue": "Võlvsaal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1651,29 +1732,11 @@
      "status": "soldout",
      "url": null
     },
-    "2026-12-10 19:00 Uskuja": {
-     "date": "2026-12-10",
-     "time": "19:00",
-     "title": "Uskuja",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
     "2026-12-11 19:00 Uskuja": {
      "date": "2026-12-11",
      "time": "19:00",
      "title": "Uskuja",
      "venue": "Taevasaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-11 19:00 Vaikus": {
-     "date": "2026-12-11",
-     "time": "19:00",
-     "title": "Vaikus",
-     "venue": "Suur saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1687,35 +1750,8 @@
      "status": "soldout",
      "url": null
     },
-    "2026-12-12 19:00 Vaikus": {
-     "date": "2026-12-12",
-     "time": "19:00",
-     "title": "Vaikus",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-14 19:00 Tõeline Lääs": {
-     "date": "2026-12-14",
-     "time": "19:00",
-     "title": "Tõeline Lääs",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-07 19:00 Orvud": {
-     "date": "2026-12-07",
-     "time": "19:00",
-     "title": "Orvud",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-07 19:00 Alguses oli laul": {
-     "date": "2026-12-07",
+    "2026-12-15 19:00 Alguses oli laul": {
+     "date": "2026-12-15",
      "time": "19:00",
      "title": "Alguses oli laul",
      "venue": "Suur saal",
@@ -1723,47 +1759,11 @@
      "status": "soldout",
      "url": null
     },
-    "2026-12-08 19:00 Alguses oli laul": {
-     "date": "2026-12-08",
+    "2026-12-16 19:00 Alguses oli laul": {
+     "date": "2026-12-16",
      "time": "19:00",
      "title": "Alguses oli laul",
      "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-08 19:00 Orvud": {
-     "date": "2026-12-08",
-     "time": "19:00",
-     "title": "Orvud",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-09 19:00 Orvud": {
-     "date": "2026-12-09",
-     "time": "19:00",
-     "title": "Orvud",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-09 19:00 EXIT!": {
-     "date": "2026-12-09",
-     "time": "19:00",
-     "title": "EXIT!",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-09 19:00 Ülestähendusi põranda alt": {
-     "date": "2026-12-09",
-     "time": "19:00",
-     "title": "Ülestähendusi põranda alt",
-     "venue": "Must saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1814,8 +1814,8 @@
      "title": "Hamlet",
      "venue": "suur saal",
      "desc": "",
-     "status": "buy",
-     "url": "https://www.piletimaailm.com/performances/153843/buy?lang=et"
+     "status": "soldout",
+     "url": null
     },
     "2026-12-08 19:00 Mets": {
      "date": "2026-12-08",
