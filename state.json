@@ -1,90 +1,9 @@
 {
- "last_check": "2026-12-17T04:32:00",
+ "last_check": "2026-12-17T10:49:00",
  "theaters": {
   "linnateater": {
    "reminders": {},
    "perfs": {
-    "2027-03-11 19:00 Teekond Damaskusesse": {
-     "date": "2027-03-11",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-20 19:00 Klaaslehekesed": {
-     "date": "2027-03-20",
-     "time": "19:00",
-     "title": "Klaaslehekesed",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-18 19:00 Teekond Damaskusesse": {
-     "date": "2027-03-18",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-16 19:00 Küürakas": {
-     "date": "2027-03-16",
-     "time": "19:00",
-     "title": "Küürakas",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-01 19:00 Klaaslehekesed": {
-     "date": "2027-03-01",
-     "time": "19:00",
-     "title": "Klaaslehekesed",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-20 19:00 Teekond Damaskusesse": {
-     "date": "2027-03-20",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-02 19:00 Klaaslehekesed": {
-     "date": "2027-03-02",
-     "time": "19:00",
-     "title": "Klaaslehekesed",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-04 19:00 Klaaslehekesed": {
-     "date": "2027-03-04",
-     "time": "19:00",
-     "title": "Klaaslehekesed",
-     "venue": "Taevasaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-19 19:00 Teekond Damaskusesse": {
-     "date": "2027-02-19",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
     "2027-03-05 19:00 Klaaslehekesed": {
      "date": "2027-03-05",
      "time": "19:00",
@@ -121,8 +40,71 @@
      "status": "soldout",
      "url": null
     },
+    "2027-03-24 19:00 Klaaslehekesed": {
+     "date": "2027-03-24",
+     "time": "19:00",
+     "title": "Klaaslehekesed",
+     "venue": "Tallinna Linnateater",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-25 19:00 Küürakas": {
+     "date": "2027-03-25",
+     "time": "19:00",
+     "title": "Küürakas",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-20 19:00 Klaaslehekesed": {
+     "date": "2027-03-20",
+     "time": "19:00",
+     "title": "Klaaslehekesed",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-16 19:00 Küürakas": {
+     "date": "2027-03-16",
+     "time": "19:00",
+     "title": "Küürakas",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-02 19:00 Klaaslehekesed": {
+     "date": "2027-03-02",
+     "time": "19:00",
+     "title": "Klaaslehekesed",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-04 19:00 Klaaslehekesed": {
+     "date": "2027-03-04",
+     "time": "19:00",
+     "title": "Klaaslehekesed",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
     "2027-02-11 19:00 Teekond Damaskusesse": {
      "date": "2027-02-11",
+     "time": "19:00",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-29 19:00 Teekond Damaskusesse": {
+     "date": "2027-01-29",
      "time": "19:00",
      "title": "Teekond Damaskusesse",
      "venue": "Must saal",
@@ -157,8 +139,8 @@
      "status": "soldout",
      "url": null
     },
-    "2027-03-09 19:00 Teekond Damaskusesse": {
-     "date": "2027-03-09",
+    "2027-01-30 19:00 Teekond Damaskusesse": {
+     "date": "2027-01-30",
      "time": "19:00",
      "title": "Teekond Damaskusesse",
      "venue": "Must saal",
@@ -166,20 +148,11 @@
      "status": "soldout",
      "url": null
     },
-    "2027-03-24 19:00 Klaaslehekesed": {
-     "date": "2027-03-24",
+    "2027-03-09 19:00 Teekond Damaskusesse": {
+     "date": "2027-03-09",
      "time": "19:00",
-     "title": "Klaaslehekesed",
-     "venue": "Tallinna Linnateater",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-25 19:00 Küürakas": {
-     "date": "2027-03-25",
-     "time": "19:00",
-     "title": "Küürakas",
-     "venue": "Suur saal",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -193,17 +166,8 @@
      "status": "soldout",
      "url": null
     },
-    "2027-02-06 19:00 Nõusolek": {
-     "date": "2027-02-06",
-     "time": "19:00",
-     "title": "Nõusolek",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-26 19:00 Teekond Damaskusesse": {
-     "date": "2027-01-26",
+    "2027-03-11 19:00 Teekond Damaskusesse": {
+     "date": "2027-03-11",
      "time": "19:00",
      "title": "Teekond Damaskusesse",
      "venue": "Must saal",
@@ -211,17 +175,26 @@
      "status": "soldout",
      "url": null
     },
-    "2027-03-01 19:00 Südameharjutus": {
+    "2027-03-18 19:00 Teekond Damaskusesse": {
+     "date": "2027-03-18",
+     "time": "19:00",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-01 19:00 Klaaslehekesed": {
      "date": "2027-03-01",
      "time": "19:00",
-     "title": "Südameharjutus",
-     "venue": "Väike saal",
+     "title": "Klaaslehekesed",
+     "venue": "Taevasaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-01-25 19:00 Teekond Damaskusesse": {
-     "date": "2027-01-25",
+    "2027-03-20 19:00 Teekond Damaskusesse": {
+     "date": "2027-03-20",
      "time": "19:00",
      "title": "Teekond Damaskusesse",
      "venue": "Must saal",
@@ -229,29 +202,11 @@
      "status": "soldout",
      "url": null
     },
-    "2027-01-21 19:00 Suur veeuputus": {
-     "date": "2027-01-21",
+    "2027-02-19 19:00 Teekond Damaskusesse": {
+     "date": "2027-02-19",
      "time": "19:00",
-     "title": "Suur veeuputus",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-09 19:00 Esietendus": {
-     "date": "2027-01-09",
-     "time": "19:00",
-     "title": "Esietendus",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-16 19:00 Suur veeuputus": {
-     "date": "2027-01-16",
-     "time": "19:00",
-     "title": "Suur veeuputus",
-     "venue": "Suur saal",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -301,15 +256,6 @@
      "status": "soldout",
      "url": null
     },
-    "2027-02-01 19:00 Esietendus": {
-     "date": "2027-02-01",
-     "time": "19:00",
-     "title": "Esietendus",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
     "2027-03-04 19:00 Ülestähendusi põranda alt": {
      "date": "2027-03-04",
      "time": "19:00",
@@ -337,6 +283,87 @@
      "status": "soldout",
      "url": null
     },
+    "2027-02-20 19:00 Suur veeuputus": {
+     "date": "2027-02-20",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-02 19:00 Südameharjutus": {
+     "date": "2027-03-02",
+     "time": "19:00",
+     "title": "Südameharjutus",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-26 19:00 Teekond Damaskusesse": {
+     "date": "2027-01-26",
+     "time": "19:00",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-01 19:00 Südameharjutus": {
+     "date": "2027-03-01",
+     "time": "19:00",
+     "title": "Südameharjutus",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-25 19:00 Teekond Damaskusesse": {
+     "date": "2027-01-25",
+     "time": "19:00",
+     "title": "Teekond Damaskusesse",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-21 19:00 Suur veeuputus": {
+     "date": "2027-01-21",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-16 19:00 Suur veeuputus": {
+     "date": "2027-01-16",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-09 19:00 Õpetatud naised": {
+     "date": "2027-01-09",
+     "time": "19:00",
+     "title": "Õpetatud naised",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-01 19:00 Esietendus": {
+     "date": "2027-02-01",
+     "time": "19:00",
+     "title": "Esietendus",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
     "2027-02-17 19:00 Nõusolek": {
      "date": "2027-02-17",
      "time": "19:00",
@@ -355,164 +382,11 @@
      "status": "soldout",
      "url": null
     },
-    "2027-02-20 19:00 Suur veeuputus": {
-     "date": "2027-02-20",
-     "time": "19:00",
-     "title": "Suur veeuputus",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
     "2027-01-20 19:00 Suur veeuputus": {
      "date": "2027-01-20",
      "time": "19:00",
      "title": "Suur veeuputus",
      "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-29 19:00 Teekond Damaskusesse": {
-     "date": "2027-01-29",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-02 19:00 Südameharjutus": {
-     "date": "2027-03-02",
-     "time": "19:00",
-     "title": "Südameharjutus",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-02 19:00 Esietendus": {
-     "date": "2027-02-02",
-     "time": "19:00",
-     "title": "Esietendus",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-30 19:00 Teekond Damaskusesse": {
-     "date": "2027-01-30",
-     "time": "19:00",
-     "title": "Teekond Damaskusesse",
-     "venue": "Must saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-13 19:00 Annapurna": {
-     "date": "2027-03-13",
-     "time": "19:00",
-     "title": "Annapurna",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-15 19:00 Annapurna": {
-     "date": "2027-03-15",
-     "time": "19:00",
-     "title": "Annapurna",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-16 19:00 Annapurna": {
-     "date": "2027-03-16",
-     "time": "19:00",
-     "title": "Annapurna",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-16 19:00 Nachtland": {
-     "date": "2027-02-16",
-     "time": "19:00",
-     "title": "Nachtland",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-16 19:00 Kolemees": {
-     "date": "2027-02-16",
-     "time": "19:00",
-     "title": "Kolemees",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-19 19:00 Avamine": {
-     "date": "2027-02-19",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-03 19:00 Avamine": {
-     "date": "2027-03-03",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-09 19:00 Õpetatud naised": {
-     "date": "2027-01-09",
-     "time": "19:00",
-     "title": "Õpetatud naised",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-04 19:00 Avamine": {
-     "date": "2027-03-04",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-05 19:00 Avamine": {
-     "date": "2027-03-05",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-23 19:00 Avamine": {
-     "date": "2027-03-23",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-24 19:00 Avamine": {
-     "date": "2027-03-24",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -546,6 +420,15 @@
     },
     "2027-01-08 19:00 Esietendus": {
      "date": "2027-01-08",
+     "time": "19:00",
+     "title": "Esietendus",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-02 19:00 Esietendus": {
+     "date": "2027-02-02",
      "time": "19:00",
      "title": "Esietendus",
      "venue": "Hobuveski",
@@ -607,83 +490,65 @@
      "status": "soldout",
      "url": null
     },
-    "2027-03-23 19:00 Viimane liivlane": {
-     "date": "2027-03-23",
+    "2027-03-13 19:00 Annapurna": {
+     "date": "2027-03-13",
      "time": "19:00",
-     "title": "Viimane liivlane",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-29 19:00 Viimane liivlane": {
-     "date": "2027-03-29",
-     "time": "19:00",
-     "title": "Viimane liivlane",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-30 19:00 Viimane liivlane": {
-     "date": "2027-03-30",
-     "time": "19:00",
-     "title": "Viimane liivlane",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-30 19:00 Tõeline lääs": {
-     "date": "2027-01-30",
-     "time": "19:00",
-     "title": "Tõeline lääs",
+     "title": "Annapurna",
      "venue": "Väike saal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-01-12 19:00 Uskuja": {
-     "date": "2027-01-12",
+    "2027-02-06 19:00 Nõusolek": {
+     "date": "2027-02-06",
      "time": "19:00",
-     "title": "Uskuja",
-     "venue": "Taevasaal",
+     "title": "Nõusolek",
+     "venue": "Must saal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-03-31 19:00 Viimane liivlane": {
-     "date": "2027-03-31",
+    "2027-03-15 19:00 Annapurna": {
+     "date": "2027-03-15",
      "time": "19:00",
-     "title": "Viimane liivlane",
-     "venue": "Võlvsaal",
+     "title": "Annapurna",
+     "venue": "Väike saal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-02-17 19:00 Avamine": {
-     "date": "2027-02-17",
+    "2027-03-16 19:00 Annapurna": {
+     "date": "2027-03-16",
      "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
+     "title": "Annapurna",
+     "venue": "Väike saal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-03-13 19:00 Uskuja": {
-     "date": "2027-03-13",
+    "2027-02-16 19:00 Nachtland": {
+     "date": "2027-02-16",
      "time": "19:00",
-     "title": "Uskuja",
-     "venue": "Taevasaal",
+     "title": "Nachtland",
+     "venue": "Suur saal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-02-01 19:00 Puhkus": {
-     "date": "2027-02-01",
+    "2027-02-16 19:00 Kolemees": {
+     "date": "2027-02-16",
      "time": "19:00",
-     "title": "Puhkus",
-     "venue": "Taevasaal",
+     "title": "Kolemees",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-09 19:00 Esietendus": {
+     "date": "2027-01-09",
+     "time": "19:00",
+     "title": "Esietendus",
+     "venue": "Hobuveski",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -706,6 +571,15 @@
      "status": "soldout",
      "url": null
     },
+    "2027-02-19 19:00 Avamine": {
+     "date": "2027-02-19",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
     "2027-03-31 19:00 Karussell": {
      "date": "2027-03-31",
      "time": "19:00",
@@ -715,20 +589,20 @@
      "status": "soldout",
      "url": null
     },
-    "2027-02-12 19:00 Vaikus": {
-     "date": "2027-02-12",
+    "2027-03-03 19:00 Avamine": {
+     "date": "2027-03-03",
      "time": "19:00",
-     "title": "Vaikus",
-     "venue": "Suur saal",
+     "title": "Avamine",
+     "venue": "Kammersaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-01-09 19:00 Puhkus": {
-     "date": "2027-01-09",
+    "2027-03-04 19:00 Avamine": {
+     "date": "2027-03-04",
      "time": "19:00",
-     "title": "Puhkus",
-     "venue": "Taevasaal",
+     "title": "Avamine",
+     "venue": "Kammersaal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -751,29 +625,29 @@
      "status": "soldout",
      "url": null
     },
-    "2027-03-18 19:00 Vaikus": {
-     "date": "2027-03-18",
+    "2027-03-05 19:00 Avamine": {
+     "date": "2027-03-05",
      "time": "19:00",
-     "title": "Vaikus",
-     "venue": "Suur saal",
+     "title": "Avamine",
+     "venue": "Kammersaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-01-08 19:00 Puhkus – Noorte Teatripäev": {
-     "date": "2027-01-08",
+    "2027-03-23 19:00 Avamine": {
+     "date": "2027-03-23",
      "time": "19:00",
-     "title": "Puhkus – Noorte Teatripäev",
-     "venue": "Taevasaal",
+     "title": "Avamine",
+     "venue": "Kammersaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-02-02 19:00 Puhkus": {
-     "date": "2027-02-02",
+    "2027-03-24 19:00 Avamine": {
+     "date": "2027-03-24",
      "time": "19:00",
-     "title": "Puhkus",
-     "venue": "Taevasaal",
+     "title": "Avamine",
+     "venue": "Kammersaal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -814,56 +688,56 @@
      "status": "soldout",
      "url": null
     },
-    "2027-03-24 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-03-24",
+    "2027-03-23 19:00 Viimane liivlane": {
+     "date": "2027-03-23",
      "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-18 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-02-18",
-     "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-25 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-03-25",
-     "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-09 19:00 EXIT!": {
-     "date": "2027-02-09",
-     "time": "19:00",
-     "title": "EXIT!",
+     "title": "Viimane liivlane",
      "venue": "Võlvsaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-02-08 19:00 Sinisilmsed": {
-     "date": "2027-02-08",
+    "2027-03-29 19:00 Viimane liivlane": {
+     "date": "2027-03-29",
      "time": "19:00",
-     "title": "Sinisilmsed",
-     "venue": "Must saal",
+     "title": "Viimane liivlane",
+     "venue": "Võlvsaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-03-01 19:00 Sinisilmsed": {
-     "date": "2027-03-01",
+    "2027-03-30 19:00 Viimane liivlane": {
+     "date": "2027-03-30",
      "time": "19:00",
-     "title": "Sinisilmsed",
-     "venue": "Must saal",
+     "title": "Viimane liivlane",
+     "venue": "Võlvsaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-30 19:00 Tõeline lääs": {
+     "date": "2027-01-30",
+     "time": "19:00",
+     "title": "Tõeline lääs",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-31 19:00 Viimane liivlane": {
+     "date": "2027-03-31",
+     "time": "19:00",
+     "title": "Viimane liivlane",
+     "venue": "Võlvsaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-17 19:00 Avamine": {
+     "date": "2027-02-17",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -886,20 +760,29 @@
      "status": "soldout",
      "url": null
     },
-    "2027-03-06 19:00 Orvud": {
-     "date": "2027-03-06",
-     "time": "19:00",
-     "title": "Orvud",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
     "2027-01-29 19:00 Vaikus": {
      "date": "2027-01-29",
      "time": "19:00",
      "title": "Vaikus",
      "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-12 19:00 Vaikus": {
+     "date": "2027-02-12",
+     "time": "19:00",
+     "title": "Vaikus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-09 19:00 Puhkus": {
+     "date": "2027-01-09",
+     "time": "19:00",
+     "title": "Puhkus",
+     "venue": "Taevasaal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -940,47 +823,29 @@
      "status": "soldout",
      "url": null
     },
-    "2027-03-05 19:00 Orvud": {
-     "date": "2027-03-05",
+    "2027-03-18 19:00 Vaikus": {
+     "date": "2027-03-18",
      "time": "19:00",
-     "title": "Orvud",
-     "venue": "Väike saal",
+     "title": "Vaikus",
+     "venue": "Suur saal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-02-22 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-02-22",
+    "2027-01-08 19:00 Puhkus – Noorte Teatripäev": {
+     "date": "2027-01-08",
      "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
+     "title": "Puhkus – Noorte Teatripäev",
+     "venue": "Taevasaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-02-23 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-02-23",
+    "2027-02-02 19:00 Puhkus": {
+     "date": "2027-02-02",
      "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-15 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-03-15",
-     "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-16 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-03-16",
-     "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
+     "title": "Puhkus",
+     "venue": "Taevasaal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -994,46 +859,73 @@
      "status": "soldout",
      "url": null
     },
-    "2027-02-08 19:00 Avamine": {
-     "date": "2027-02-08",
+    "2027-03-24 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-03-24",
      "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-01-26 19:00 Öö": {
-     "date": "2027-01-26",
+    "2027-03-25 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-03-25",
      "time": "19:00",
-     "title": "Öö",
-     "venue": "Taevasaal",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-02-09 19:00 Avamine": {
+    "2027-02-09 19:00 EXIT!": {
      "date": "2027-02-09",
      "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
+     "title": "EXIT!",
+     "venue": "Võlvsaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-01-27 19:00 Öö": {
-     "date": "2027-01-27",
+    "2027-01-12 19:00 Uskuja": {
+     "date": "2027-01-12",
      "time": "19:00",
-     "title": "Öö",
+     "title": "Uskuja",
      "venue": "Taevasaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-02-05 19:00 Öö": {
-     "date": "2027-02-05",
+    "2027-02-08 19:00 Sinisilmsed": {
+     "date": "2027-02-08",
      "time": "19:00",
-     "title": "Öö",
+     "title": "Sinisilmsed",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-01 19:00 Sinisilmsed": {
+     "date": "2027-03-01",
+     "time": "19:00",
+     "title": "Sinisilmsed",
+     "venue": "Must saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-13 19:00 Uskuja": {
+     "date": "2027-03-13",
+     "time": "19:00",
+     "title": "Uskuja",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-01 19:00 Puhkus": {
+     "date": "2027-02-01",
+     "time": "19:00",
+     "title": "Puhkus",
      "venue": "Taevasaal",
      "desc": "",
      "status": "soldout",
@@ -1062,6 +954,15 @@
      "time": "18:00",
      "title": "Elu on unenägu",
      "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-06 19:00 Orvud": {
+     "date": "2027-03-06",
+     "time": "19:00",
+     "title": "Orvud",
+     "venue": "Väike saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1120,11 +1021,56 @@
      "status": "soldout",
      "url": null
     },
+    "2027-03-05 19:00 Orvud": {
+     "date": "2027-03-05",
+     "time": "19:00",
+     "title": "Orvud",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-22 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-02-22",
+     "time": "19:00",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-23 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-02-23",
+     "time": "19:00",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-15 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-03-15",
+     "time": "19:00",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
     "2027-03-09 19:00 Öö": {
      "date": "2027-03-09",
      "time": "19:00",
      "title": "Öö",
      "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-16 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-03-16",
+     "time": "19:00",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1156,20 +1102,74 @@
      "status": "soldout",
      "url": null
     },
-    "2027-01-11 19:00 Uskuja": {
-     "date": "2027-01-11",
+    "2027-02-18 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-02-18",
      "time": "19:00",
-     "title": "Uskuja",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-08 19:00 Avamine": {
+     "date": "2027-02-08",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-26 19:00 Öö": {
+     "date": "2027-01-26",
+     "time": "19:00",
+     "title": "Öö",
      "venue": "Taevasaal",
      "desc": "",
      "status": "soldout",
      "url": null
     },
-    "2027-01-13 19:00 Avamine": {
-     "date": "2027-01-13",
+    "2027-02-09 19:00 Avamine": {
+     "date": "2027-02-09",
      "time": "19:00",
      "title": "Avamine",
      "venue": "Kammersaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-27 19:00 Öö": {
+     "date": "2027-01-27",
+     "time": "19:00",
+     "title": "Öö",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-05 19:00 Öö": {
+     "date": "2027-02-05",
+     "time": "19:00",
+     "title": "Öö",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-07 19:00 Avamine": {
+     "date": "2027-01-07",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-13 19:00 Kolemees": {
+     "date": "2027-01-13",
+     "time": "19:00",
+     "title": "Kolemees",
+     "venue": "Väike saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1183,12 +1183,48 @@
      "status": "soldout",
      "url": null
     },
+    "2027-02-05 19:00 Orvud": {
+     "date": "2027-02-05",
+     "time": "19:00",
+     "title": "Orvud",
+     "venue": "Väike saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-07 19:00 Esietendus": {
+     "date": "2027-01-07",
+     "time": "19:00",
+     "title": "Esietendus",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-17 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
+     "date": "2027-02-17",
+     "time": "19:00",
+     "title": "Käitumisreeglid tänapäeva ühiskonnas",
+     "venue": "Hobuveski",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
     "2027-01-22 18:00 Teekond Damaskusesse": {
      "date": "2027-01-22",
      "time": "18:00",
      "title": "Teekond Damaskusesse",
      "venue": "Must saal",
      "desc": "ESIETENDUS!",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-03-22 19:00 Viimane liivlane": {
+     "date": "2027-03-22",
+     "time": "19:00",
+     "title": "Viimane liivlane",
+     "venue": "Võlvsaal",
+     "desc": "",
      "status": "soldout",
      "url": null
     },
@@ -1273,15 +1309,6 @@
      "status": "soldout",
      "url": null
     },
-    "2027-02-22 19:00 Alguses oli laul": {
-     "date": "2027-02-22",
-     "time": "19:00",
-     "title": "Alguses oli laul",
-     "venue": "Suur saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
     "2027-01-28 19:00 Tõeline lääs": {
      "date": "2027-01-28",
      "time": "19:00",
@@ -1309,11 +1336,20 @@
      "status": "soldout",
      "url": null
     },
-    "2027-02-15 19:00 Nachtland": {
-     "date": "2027-02-15",
+    "2027-01-11 19:00 Uskuja": {
+     "date": "2027-01-11",
      "time": "19:00",
-     "title": "Nachtland",
-     "venue": "Suur saal",
+     "title": "Uskuja",
+     "venue": "Taevasaal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-13 19:00 Avamine": {
+     "date": "2027-01-13",
+     "time": "19:00",
+     "title": "Avamine",
+     "venue": "Kammersaal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1323,69 +1359,6 @@
      "time": "19:00",
      "title": "Öö",
      "venue": "Taevasaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-07 19:00 Avamine": {
-     "date": "2027-01-07",
-     "time": "19:00",
-     "title": "Avamine",
-     "venue": "Kammersaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-13 19:00 Kolemees": {
-     "date": "2027-01-13",
-     "time": "19:00",
-     "title": "Kolemees",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-05 19:00 Orvud": {
-     "date": "2027-02-05",
-     "time": "19:00",
-     "title": "Orvud",
-     "venue": "Väike saal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-07 19:00 Esietendus": {
-     "date": "2027-01-07",
-     "time": "19:00",
-     "title": "Esietendus",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-02-17 19:00 Käitumisreeglid tänapäeva ühiskonnas": {
-     "date": "2027-02-17",
-     "time": "19:00",
-     "title": "Käitumisreeglid tänapäeva ühiskonnas",
-     "venue": "Hobuveski",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-03-22 19:00 Viimane liivlane": {
-     "date": "2027-03-22",
-     "time": "19:00",
-     "title": "Viimane liivlane",
-     "venue": "Võlvsaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2027-01-15 19:00 Suur veeuputus": {
-     "date": "2027-01-15",
-     "time": "19:00",
-     "title": "Suur veeuputus",
-     "venue": "Suur saal",
      "desc": "",
      "status": "soldout",
      "url": null
@@ -1426,6 +1399,42 @@
      "status": "soldout",
      "url": null
     },
+    "2027-02-22 19:00 Alguses oli laul": {
+     "date": "2027-02-22",
+     "time": "19:00",
+     "title": "Alguses oli laul",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-02-15 19:00 Nachtland": {
+     "date": "2027-02-15",
+     "time": "19:00",
+     "title": "Nachtland",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2027-01-15 19:00 Suur veeuputus": {
+     "date": "2027-01-15",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
+    "2026-12-18 19:00 Suur veeuputus": {
+     "date": "2026-12-18",
+     "time": "19:00",
+     "title": "Suur veeuputus",
+     "venue": "Suur saal",
+     "desc": "",
+     "status": "soldout",
+     "url": null
+    },
     "2026-12-17 19:00 Ülestähendusi põranda alt": {
      "date": "2026-12-17",
      "time": "19:00",
@@ -1458,15 +1467,6 @@
      "time": "19:00",
      "title": "Avamine",
      "venue": "Kammersaal",
-     "desc": "",
-     "status": "soldout",
-     "url": null
-    },
-    "2026-12-18 19:00 Suur veeuputus": {
-     "date": "2026-12-18",
-     "time": "19:00",
-     "title": "Suur veeuputus",
-     "venue": "Suur saal",
      "desc": "",
      "status": "soldout",
      "url": null
